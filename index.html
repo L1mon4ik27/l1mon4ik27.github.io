@@ -3,36 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Главная</title>
+    <meta name="theme-color" content="#0d1117">
+    <meta name="description" content="L1mon — мои страницы и социальные сети.">
+    <title>L1mon</title>
+    <link rel="icon" href="assets/logo-dark.png">
     <link rel="stylesheet" href="CSS/style.css">
+    <script>
+        (() => {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.dataset.theme = savedTheme || systemTheme;
+        })();
+    </script>
+    <script src="JS/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <img id="logo" src="assets/logo-dark.png" alt="Логотип">
-        <p>L1mon | Devlog</p>
-        <button id="theme-toggle">☀</button>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="L1mon — на главную">
+            <img class="brand__logo" id="logo" src="assets/logo-dark.png" alt="">
+            <span class="brand__name">L1mon</span>
+        </a>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"></path>
+            </svg>
+        </button>
     </header>
+    <main id="home">
+        <section class="hero page-width">
+            <p class="eyebrow"><span class="status-dot"></span> PERSONAL PAGE</p>
+            <h1>Привет, я <span class="hero__accent">L1mon.</span></h1>
+            <p class="hero__description">Моё небольшое пространство в интернете. Здесь собраны ссылки на мои площадки, где можно следить за тем, чем я занимаюсь.</p>
+        </section>
 
-    <nav>
-        <a href="index.html" class="current-page">Обо мне</a>
-    </nav>
+        <section class="social-section page-width" aria-labelledby="social-title">
+            <div class="section-heading">
+                <p class="section-heading__index"></p>
+                <h2 id="social-title">Мои площадки</h2>
+            </div>
 
-    <main>
-        <section>
-            <h2>Ссылки</h2>
-            <hr>
-            <div class="link-button">
-                <a href="https://t.me/l1mon_4ik27">Телеграм</a>
-                <a href="https://github.com/L1mon4ik27">Гитхаб</a>
-                <a href="https://www.twitch.tv/l1mon4ik27">Твич</a>
+            <div class="social-grid">
+                <a class="social-card" href="https://t.me/l1mon_4ik27" target="_blank" rel="noopener noreferrer">
+                    <span class="social-card__icon" aria-hidden="true">&#10148;</span>
+                    <span class="social-card__body">
+                        <span class="social-card__title">Telegram</span>
+                        <span class="social-card__description">Канал и общение</span>
+                    </span>
+                    <span class="social-card__arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="social-card" href="https://github.com/L1mon4ik27" target="_blank" rel="noopener noreferrer">
+                    <span class="social-card__icon" aria-hidden="true">&lt;/&gt;</span>
+                    <span class="social-card__body">
+                        <span class="social-card__title">GitHub</span>
+                        <span class="social-card__description">Мои репозитории</span>
+                    </span>
+                    <span class="social-card__arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a class="social-card" href="https://www.twitch.tv/l1mon4ik27" target="_blank" rel="noopener noreferrer">
+                    <span class="social-card__icon" aria-hidden="true">&#10066;</span>
+                    <span class="social-card__body">
+                        <span class="social-card__title">Twitch</span>
+                        <span class="social-card__description">Стримы и эфиры</span>
+                    </span>
+                    <span class="social-card__arrow" aria-hidden="true">↗</span>
+                </a>
             </div>
         </section>
     </main>
 
-    <footer>
-        © 2026 L1mon
+    <footer class="site-footer">
+        <div class="page-width site-footer__inner">
+            <span class="site-footer__copyright">© <span id="current-year">2026</span> L1mon</span>
+        </div>
     </footer>
-    
 </body>
-<script src="JS/main.js"></script>
 </html>
