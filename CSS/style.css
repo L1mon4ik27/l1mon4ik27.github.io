@@ -1,60 +1,34 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;600;700&display=swap");
 
 
+
 :root {
     color-scheme: dark;
-
-    /* Citraverse Brand */
-    --brand-primary: #45d6b0;
-    --brand-hover: #83e8ce;
-    --brand-dark: #25b991;
-
-    /* Dark Theme */
-    --page-bg: #0d1117;
-    --header-bg: rgba(13, 17, 23, 0.9);
-    --surface-bg: #161b22;
-    --surface-hover: #1c232d;
-    --surface-elevated: #212832;
-
-    /* Text */
-    --text-primary: #f0f3f6;
-    --text-secondary: #9da7b3;
-    --text-muted: #77818d;
-
-    /* Borders */
-    --border-color: #303943;
-
-    /* Layout */
+    --page-bg: #0b1214;
+    --header-bg: rgba(11, 18, 20, 0.92);
+    --surface-bg: #131e20;
+    --surface-hover: #1b2a2b;
+    --text-primary: #edf7f4;
+    --text-secondary: #a0b8b1;
+    --text-muted: #718a82;
+    --border-color: #293b38;
     --content-width: 900px;
     --header-height: 68px;
-
-    /* Animation */
     --transition: 180ms ease;
 }
 
 :root[data-theme="light"] {
     color-scheme: light;
-
-    /* Citraverse Brand */
-    --brand-primary: #168f73;
-    --brand-hover: #11765f;
-    --brand-dark: #0d654f;
-
-    /* Light Theme */
-    --page-bg: #f5f8f7;
-    --header-bg: rgba(245, 248, 247, 0.9);
+    --page-bg: #f2f8f6;
+    --header-bg: rgba(242, 248, 246, 0.92);
     --surface-bg: #ffffff;
-    --surface-hover: #edf4f1;
-    --surface-elevated: #e5eeea;
-
-    /* Text */
-    --text-primary: #1b2422;
-    --text-secondary: #53645f;
-    --text-muted: #788982;
-
-    /* Borders */
-    --border-color: #d5e1dc;
+    --surface-hover: #e8f3ef;
+    --text-primary: #172824;
+    --text-secondary: #506b62;
+    --text-muted: #789087;
+    --border-color: #cdded7;
 }
+
 
 * {
     box-sizing: border-box;
